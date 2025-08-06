@@ -57,3 +57,9 @@ If you want to run CodeCast locally follow these steps:
    ```
    npm start
    ```
+
+   ## OUTPUT
+   <img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/e3fa91c3-37bd-49d3-a03a-ceb30cbe9c0c" />
+
+
+   
